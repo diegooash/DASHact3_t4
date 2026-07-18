@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Categorias</title>
+</head>
+<body>
+    <h1>Categorias</h1>
+
+    <p>
+        <a th:href="@{/web/canciones}">Volver a canciones</a>
+    </p>
+
+    <h2>Nueva categoria</h2>
+    <form th:action="@{/web/categorias}" th:object="${categoria}" method="post">
+        <label for="nombre">Nombre:</label>
+        <input id="nombre" type="text" th:field="*{nombre}" required>
+        <button type="submit">Guardar</button>
+    </form>
+
+    <h2>Listado</h2>
+    <table border="1" cellpadding="6">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:if="${#lists.isEmpty(categorias)}">
+                <td colspan="2">No hay categorias registradas.</td>
+            </tr>
+            <tr th:each="categoria : ${categorias}">
+                <td th:text="${categoria.id}"></td>
+                <td th:text="${categoria.nombre}"></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

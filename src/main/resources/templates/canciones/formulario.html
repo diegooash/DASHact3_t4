@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${titulo}">Formulario de cancion</title>
+</head>
+<body>
+    <h1 th:text="${titulo}">Formulario de cancion</h1>
+
+    <p>
+        <a th:href="@{/web/canciones}">Volver a canciones</a>
+        |
+        <a th:href="@{/web/categorias}">Administrar categorias</a>
+    </p>
+
+    <p th:if="${sinCategorias}">
+        Primero crea al menos una categoria para poder guardar canciones.
+    </p>
+
+    <form th:if="${!sinCategorias}"
+          th:object="${cancion}"
+          th:action="${cancion.id == null} ? @{/web/canciones} : @{/web/canciones/{id}(id=${cancion.id})}"
+          method="post">
+        <div>
+            <label for="nombre">Nombre:</label>
+            <input id="nombre" type="text" th:field="*{nombre}" required>
+        </div>
+
+        <div>
+            <label for="artista">Artista:</label>
+            <input id="artista" type="text" th:field="*{artista}" required>
+        </div>
+
+        <div>
+            <label for="categoria">Categoria:</label>
+            <select id="categoria" th:field="*{categoria.id}" required>
+                <option value="">Selecciona una categoria</option>
+                <option th:each="categoria : ${categorias}"
+                        th:value="${categoria.id}"
+                        th:text="${categoria.nombre}"></option>
+            </select>
+        </div>
+
+        <div>
+            <button type="submit">Guardar</button>
+        </div>
+    </form>
+</body>
+</html>
