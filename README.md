@@ -18,8 +18,8 @@
 | **Actividad** | Actividad 3. CRUD en Spring Boot y Relaciones |
 | **Alumno** | Diego Alonso Sanchez Hernandez |
 
-[![GitHub Proyecto](https://img.shields.io/badge/GitHub-Repositorio-100000?style=for-the-badge&logo=github&logoColor=white)]()
-[![VPS Proyecto](https://img.shields.io/badge/VPS-Proyecto-1E90FF?style=for-the-badge&logo=serverfault&logoColor=white)]()
+[![GitHub Proyecto](https://img.shields.io/badge/GitHub-Repositorio-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/diegooash/DASHact3_t4.git)
+[![VPS Proyecto](https://img.shields.io/badge/VPS-Proyecto-1E90FF?style=for-the-badge&logo=serverfault&logoColor=white)](http://auramusic.lat:8085/web/canciones)
 
 </div>
 
