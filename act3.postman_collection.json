@@ -1,0 +1,106 @@
+{
+	"info": {
+		"_postman_id": "213cab9d-a73f-4a95-a4d6-34138919a5ee",
+		"name": "act3",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "56496222",
+		"_collection_link": "https://navigation-engineer-41923137-1509350.postman.co/workspace/DIEGO-ALONSO-SANCHEZ-HERNANDEZ'~226499e0-406a-4626-87a1-21c1c7502e54/collection/56496222-213cab9d-a73f-4a95-a4d6-34138919a5ee?action=share&source=collection_link&creator=56496222"
+	},
+	"item": [
+		{
+			"name": "post",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"nombre\": \"Volver Volver\",\n  \"artista\": \"Vicente Fernandez\",\n  \"categoria\": {\n    \"id\": 1\n  }\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/canciones",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"canciones"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "put",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"nombre\": \"Volver Volver En Vivo\",\n  \"artista\": \"Vicente Fernandez\",\n  \"categoria\": {\n    \"id\": 1\n  }\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://auramusic.lat:8085/canciones/4",
+					"protocol": "http",
+					"host": [
+						"auramusic",
+						"lat"
+					],
+					"port": "8085",
+					"path": [
+						"canciones",
+						"4"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DELETE",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/canciones/4",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"canciones",
+						"4"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
